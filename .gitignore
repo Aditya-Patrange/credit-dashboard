@@ -60,3 +60,4 @@ application-local.properties
 out/
 bin/
 
+backend/src/main/resources/application-local.properties
