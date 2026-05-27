@@ -25,12 +25,23 @@ public class AuthApiClient {
 	    private String password;
 
 	    public AuthResponseDto authenticate() {
+	    	
+	        AuthRequestDto requestDto =
+	                new AuthRequestDto(email, password);
 
-	        AuthRequestDto requestDto = new AuthRequestDto(email, password);
+	        System.out.println("Auth URL: " + authUrl);
+	        System.out.println("Email from properties: " + email);
+	        System.out.println("Password from properties: " + password);
+
+	        System.out.println("Email: " + requestDto.getEmailId());
+	        System.out.println("Password: " + requestDto.getPassword());
 
 	        return webClient
 	                .post()
 	                .uri(authUrl)
+	                .header("Content-Type", "application/json")
+	                .header("Accept", "application/json")
+	                .header("User-Agent", "PostmanRuntime/7.32.3")
 	                .bodyValue(requestDto)
 	                .retrieve()
 	                .bodyToMono(AuthResponseDto.class)
