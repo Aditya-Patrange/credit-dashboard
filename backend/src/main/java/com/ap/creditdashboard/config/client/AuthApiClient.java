@@ -29,13 +29,6 @@ public class AuthApiClient {
 	        AuthRequestDto requestDto =
 	                new AuthRequestDto(email, password);
 
-	        System.out.println("Auth URL: " + authUrl);
-	        System.out.println("Email from properties: " + email);
-	        System.out.println("Password from properties: " + password);
-
-	        System.out.println("Email: " + requestDto.getEmailId());
-	        System.out.println("Password: " + requestDto.getPassword());
-
 	        return webClient
 	                .post()
 	                .uri(authUrl)
