@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <div class="dashboard-card">
+
+            <h1 class="title">Credit Dashboard</h1>
+
+            <p class="subtitle">
+                Fetch profile finder current credit balance.
+            </p>
+
+            <button id="fetchBtn" class="fetch-btn">
+                Fetch Current Balance
+            </button>
+
+            <div id="loading" class="loading-text">
+                Loading...
+            </div>
+
+            <div id="errorBox" class="error-box"></div>
+
+            <div id="resultCard" class="result-card">
+
+                <div class="result-row">
+                    <span>Balance Credit</span>
+                    <span id="balanceCredit">-</span>
+                </div>
+
+                <div class="result-row">
+                    <span>Used Credit</span>
+                    <span id="usedCredit">-</span>
+                </div>
+
+                <div class="result-row">
+                    <span>Status</span>
+                    <span id="status">-</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
